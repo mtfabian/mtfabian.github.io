@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nic Fabian · Communication, Strategy & Project Management</title>
+<meta name="description" content="Nic Fabian: communication, strategy and project management professional based in the Philippines. Selected work: Trackproof and the Philippine Brand Reputation Index.">
+<meta property="og:title" content="Nic Fabian · Communication, Strategy & Project Management">
+<meta property="og:description" content="Clear messages, sound strategy, projects that land. Selected work: Trackproof and the Philippine Brand Reputation Index.">
+<meta property="og:url" content="https://mtfabian.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f4e4a'/><text x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23f6f1e7' text-anchor='middle'>NF</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f6f1e7;
+    --card: #fffdf8;
+    --ink: #1c1b19;
+    --muted: #5f5a52;
+    --line: #e2d9c8;
+    --accent: #1f4e4a;      /* deep teal */
+    --accent-soft: #dfe9e5;
+    --warm: #c0592b;        /* terracotta highlight */
+    --radius: 14px;
+    --max: 1080px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #151614;
+      --card: #1d1f1c;
+      --ink: #efebe3;
+      --muted: #a8a397;
+      --line: #2f322d;
+      --accent: #8fc4b9;
+      --accent-soft: #233330;
+      --warm: #e08a5f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 17px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .logo { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 20px; color: var(--ink); text-decoration: none; }
+  nav ul { list-style: none; display: flex; gap: 24px; margin: 0; padding: 0; }
+  nav ul a { color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 500; }
+  nav ul a:hover { color: var(--ink); }
+  @media (max-width: 600px) { nav ul { gap: 14px; } nav ul li:nth-child(1) { display: none; } }
+
+  /* Hero */
+  .hero { padding: 96px 0 72px; }
+  .eyebrow {
+    display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--accent); background: var(--accent-soft); padding: 6px 12px; border-radius: 10px; margin-bottom: 24px;
+  }
+  h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
+  .hero h1 { font-size: clamp(40px, 6vw, 68px); max-width: 15ch; }
+  .hero h1 em { font-style: normal; color: var(--warm); }
+  .hero p.lede { font-size: clamp(18px, 2vw, 21px); color: var(--muted); max-width: 56ch; margin: 24px 0 36px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 999px;
+    font-weight: 600; font-size: 15px; text-decoration: none; border: 1.5px solid var(--accent); transition: transform .15s, background .15s;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--accent); color: var(--paper); }
+  .btn-ghost { color: var(--accent); background: transparent; }
+  .btn-ghost:hover { background: var(--accent-soft); }
+
+  /* Pillars under hero */
+  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-top: 64px; }
+  .pillar { background: var(--card); padding: 24px; }
+  .pillar b { display: block; font-family: Fraunces, Georgia, serif; font-size: 19px; margin-bottom: 4px; }
+  .pillar span { color: var(--muted); font-size: 15px; }
+  @media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
+
+  /* Sections */
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  .sec-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px; }
+  .sec-num { font-family: Fraunces, Georgia, serif; color: var(--warm); font-size: 18px; }
+  .sec-head h2 { font-size: clamp(28px, 3.5vw, 38px); }
+
+  .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; }
+  .about p { margin: 0 0 16px; font-size: 18px; }
+  .facts { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .facts dl { margin: 0; display: grid; gap: 14px; }
+  .facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+  .facts dd { margin: 2px 0 0; font-weight: 500; }
+  @media (max-width: 760px) { .about { grid-template-columns: 1fr; } }
+
+  /* Work cards */
+  .work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .card .tag { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .card h3 { font-size: 26px; }
+  .card .quote { font-family: Fraunces, Georgia, serif; font-size: 18px; color: var(--accent); margin: 0; }
+  .card p { margin: 0; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 4px 0 0; }
+  .chips li { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); }
+  .links a { font-weight: 600; font-size: 15px; text-decoration: none; }
+  .links a::after { content: " →"; }
+  .links a:hover { text-decoration: underline; }
+  @media (max-width: 760px) { .work { grid-template-columns: 1fr; } }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .skill { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; }
+  .skill h3 { font-size: 21px; margin-bottom: 8px; }
+  .skill p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+  .verbs { font-size: 14px; color: var(--ink); }
+  .verbs span + span::before { content: " · "; color: var(--muted); }
+  .note { margin-top: 28px; font-size: 14px; color: var(--muted); }
+  @media (max-width: 760px) { .skills { grid-template-columns: 1fr; } }
+
+  /* Contact */
+  .contact { text-align: center; padding: 96px 0; }
+  .contact h2 { font-size: clamp(32px, 4.5vw, 48px); margin-bottom: 16px; }
+  .contact p { color: var(--muted); margin: 0 auto 32px; max-width: 48ch; }
+  .contact .btns { justify-content: center; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 14px; color: var(--muted); }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  footer a { color: var(--muted); }
+
+  :focus-visible { outline: 2px solid var(--warm); outline-offset: 3px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Nic Fabian</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Communication · Strategy · Project management</span>
+      <!-- EDIT: headline. Keep it under ~10 words. -->
+      <h1>I turn messy briefs into <em>plans people act on.</em></h1>
+      <!-- EDIT: one-line positioning statement. -->
+      <p class="lede">I'm a communication, strategy and project-management professional based in the Philippines. I help teams decide what to say, why it matters, and how to get it shipped.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/nicfabian/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <!-- EDIT: replace hello@example.com with your real email (two places on this page). -->
+        <a class="btn btn-ghost" href="mailto:hello@example.com">Email me</a>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar"><b>Communication</b><span>Messages, positioning and writing that make the point quickly.</span></div>
+        <div class="pillar"><b>Strategy</b><span>Research, market reads and the plan that follows from them.</span></div>
+        <div class="pillar"><b>Project management</b><span>Scope, schedules and people lined up so the work lands.</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">01</span><h2>About</h2></div>
+      <div class="about">
+        <div>
+          <!-- EDIT: your 2–3 sentence bio. -->
+          <p>I've worked across several roles at once, as a writer, a strategist and a project lead, and I like it that way. Moving between them means I can take an idea from a rough brief to a named, positioned and scoped product.</p>
+          <p>Lately I've been building my own products to prove it: a skill-tracking tool for career changers, and a reputation index for brands in the Philippines.</p>
+        </div>
+        <aside class="facts">
+          <dl>
+            <div><dt>Based in</dt><dd>Philippines</dd></div>
+            <div><dt>Focus</dt><dd>Communication, strategy, project management</dd></div>
+            <div><dt>Open to</dt><dd>Roles, projects and collaborations</dd></div>
+            <div><dt>Find me</dt><dd><a href="https://www.linkedin.com/in/nicfabian/" target="_blank" rel="noopener">linkedin.com/in/nicfabian</a></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">02</span><h2>Selected work</h2></div>
+      <div class="work">
+
+        <article class="card">
+          <span class="tag">Product strategy · UX writing</span>
+          <h3>Trackproof</h3>
+          <p class="quote">"Time spent isn't the same as impact made."</p>
+          <p>A skill radar builder that scores every skill twice: once for effort, once for contribution to the result. It caps each project at five action verbs, credits the enabling work that usually goes unseen, and adds up transferable skills across a whole portfolio.</p>
+          <ul class="chips">
+            <li>Product strategy</li><li>Positioning & naming</li><li>UX writing</li><li>Market assessment (PH vs US)</li><li>Project scoping</li>
+          </ul>
+          <div class="links">
+            <a href="https://mtfabian.github.io/trackproof-sample/">Live wireframes</a>
+            <a href="https://claude.ai/artifact/9DBxPxJrNWarie8o1URehx" target="_blank" rel="noopener">Try the builder</a>
+            <a href="https://claude.ai/artifact/JP9S62w1i8u3aJc9f6bcPX" target="_blank" rel="noopener">Case study</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">Research · Product planning</span>
+          <h3>Philippine Brand Reputation Index</h3>
+          <!-- EDIT: one-line description of ph-bri. -->
+          <p class="quote">How Filipinos see the brands they use.</p>
+          <p>A reputation index for brands in the Philippines, taken from first idea to a full product plan: what it measures, who it serves, and how it would launch.</p>
+          <ul class="chips">
+            <li>Research design</li><li>Product planning</li><li>Market strategy</li><li>Reputation & PR</li>
+          </ul>
+          <div class="links">
+            <a href="https://mtfabian.github.io/ph-bri-portfolio/">Live site</a>
+            <a href="https://claude.ai/artifact/4U5C1sbmKFX5yWwu9BLfQz" target="_blank" rel="noopener">Product plan</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">03</span><h2>What I bring</h2></div>
+      <div class="skills">
+        <div class="skill">
+          <h3>Communication</h3>
+          <p>Saying the right thing to the right people, in as few words as it takes.</p>
+          <div class="verbs"><span>wrote</span><span>edited</span><span>presented</span><span>persuaded</span><span>publicized</span></div>
+        </div>
+        <div class="skill">
+          <h3>Strategy</h3>
+          <p>Reading the market, weighing the options and recommending a path.</p>
+          <div class="verbs"><span>analyzed</span><span>synthesized</span><span>formulated</span><span>recommended</span><span>envisioned</span></div>
+        </div>
+        <div class="skill">
+          <h3>Project management</h3>
+          <p>Turning the plan into scope, schedule and owners, then seeing it through.</p>
+          <div class="verbs"><span>planned</span><span>coordinated</span><span>scheduled</span><span>monitored</span><span>delegated</span></div>
+        </div>
+      </div>
+      <p class="note">Verbs from the competency list I use in Trackproof, five per skill, the same limit the tool applies to each project.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's work on something.</h2>
+      <p>Have a project, a role or an idea that needs a clear message and a plan? I'd like to hear about it.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="mailto:hello@example.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/nicfabian/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Nic Fabian</span>
+    <span>Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
